@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-black text-ivory font-sans antialiased; }
+:focus-visible { outline: 2px solid #f3e3b0; outline-offset: 3px; }
+@layer components {
+  .metal { background: linear-gradient(100deg,#7a5a1e,#c9a24b 25%,#fff3c4 45%,#c9a24b 60%,#7a5a1e 80%,#e8cc7a); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shine 7s linear infinite; }
+  .wrap { @apply mx-auto max-w-6xl px-5 py-20; }
+  .h1 { @apply font-display text-5xl md:text-7xl mb-8 leading-tight; }
+  .btn { @apply inline-flex items-center gap-2 border border-gold px-6 py-3 text-gold transition hover:bg-gold hover:text-black disabled:opacity-40; }
+  .solid { @apply bg-gold text-black hover:bg-champagne; }
+  .field { @apply w-full border border-gold/30 bg-black p-3 text-ivory; }
+}
+@keyframes shine { to { background-position: -250% 0; } }
+@media (prefers-reduced-motion: reduce) { .metal { animation: none; } }

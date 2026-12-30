@@ -1,0 +1,1 @@
+export default {content:["./index.html","./src/**/*.{ts,tsx}"],theme:{extend:{colors:{gold:"#c9a24b",champagne:"#f3e3b0",ivory:"#ede8dc"},fontFamily:{display:["Bodoni Moda","Didot","serif"],sans:["Manrope","system-ui","sans-serif"]}}},plugins:[]};
